@@ -1,0 +1,3 @@
+class_code,pair_code,lesson_code,condition,pupils_present,unique_contributors,known_frequency,seldom_aloud,new_themes,priority_themes_due,priority_themes_addressed,extra_review_minutes,observation_status
+S1-C1,P01,L01,ordinary,28,5,5,1,1,1,1,0,complete
+S1-C1,P01,L02,cards,27,10,8,4,3,2,2,5,complete
