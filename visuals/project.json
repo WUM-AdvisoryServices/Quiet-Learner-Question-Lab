@@ -1,0 +1,48 @@
+{
+  "project": "Quiet Learner Question Lab",
+  "audience": "Pupils and teachers testing a private question option",
+  "timezone": "Asia/Karachi",
+  "relevancy": {
+    "label": "Planning relevancy",
+    "start": null,
+    "end": null,
+    "priority_months": [],
+    "basis": "Dates and local priority months await confirmation in the published planning material.",
+    "colors": {
+      "high": "#166534",
+      "moderate": "#854d0e",
+      "low": "#475569"
+    }
+  },
+  "sdg": [
+    4
+  ],
+  "demographics": {
+    "source": "README.md and PILOT_PLAN.md · planning assumptions pending field validation",
+    "accent": "#087f72",
+    "dimensions": [
+      {
+        "label": "Target groups",
+        "categories": [
+          {
+            "label": "Classroom pupils",
+            "percent": null
+          },
+          {
+            "label": "Teachers",
+            "percent": null
+          }
+        ]
+      },
+      {
+        "label": "Planned setting",
+        "categories": [
+          {
+            "label": "Two schools, one or two classes each",
+            "percent": null
+          }
+        ]
+      }
+    ]
+  }
+}
